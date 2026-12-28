@@ -1,6 +1,6 @@
 ## Hi, I'm Tirth
 
-CS student at **Cleveland State University** (GPA: 3.52 / 4.00, Dean's List) with a Minor in Mathematics.
+CS student at **Cleveland State University** with a Minor in Mathematics.
 
 I build full-stack and backend applications using **Python, Java, and TypeScript** — from deployed web platforms to REST APIs with automated test suites. I'm actively seeking **software engineering internships and co-ops** starting Fall 2026.
 
