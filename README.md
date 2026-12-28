@@ -19,19 +19,21 @@ I build full-stack and backend applications using **Python, Java, and TypeScript
 
 ### Tech stack
 
-**Languages:** Python · Java · TypeScript · JavaScript · SQL
-
-**Backend:** Flask · Spring Boot · FastAPI · REST APIs
-
-**Frontend:** Next.js · React · Tailwind CSS
-
-**Databases:** PostgreSQL · Supabase · SQLite
-
-**Cloud:** Vercel
-
-**Testing:** Vitest · Testing Library · JUnit · Testcontainers · pytest
-
-**Tools:** Git · Clerk · scikit-learn · Groq · Flyway · Bucket4j · Tableau
+![Python](https://skillicons.dev/icons?i=py)
+![Java](https://skillicons.dev/icons?i=java)
+![TypeScript](https://skillicons.dev/icons?i=ts)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![Flask](https://skillicons.dev/icons?i=flask)
+![Spring](https://skillicons.dev/icons?i=spring)
+![FastAPI](https://skillicons.dev/icons?i=fastapi)
+![Next.js](https://skillicons.dev/icons?i=nextjs)
+![React](https://skillicons.dev/icons?i=react)
+![Tailwind CSS](https://skillicons.dev/icons?i=tailwind)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![SQLite](https://skillicons.dev/icons?i=sqlite)
+![Supabase](https://skillicons.dev/icons?i=supabase)
+![Vercel](https://skillicons.dev/icons?i=vercel)
+![Git](https://skillicons.dev/icons?i=git)
 
 ---
 
